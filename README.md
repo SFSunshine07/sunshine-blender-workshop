@@ -1,14 +1,8 @@
 # sunshine-blender-workshop
-随便塞点Blender小玩意，署名SFSunshine即可使用
+随便塞点Blender小玩意开源，署名SFSunshine即可使用。
 
-## 关于雾雨邸(Kirisame Household)：
-显而易见，整个雾雨邸被包装在一个集合里，你可以直接**追加->Collection->Kirisame_Household**来放置建筑。
+里面的东西有点dsh辅助啥的会提前声明，使用详情和成品图请见各个文件的release。
 
-在右上角的scene部分（*对于不熟悉的朋友，在场景集合的小字上方*），有**Kirisame_Day**和**Kirisame_Night**两个场景，选择Night即可打开夜晚带有室内灯光的版本。
-<p align="center">
-    <img src="Kirisame_Day.png" alt="1" width="80%">
-</p>
+我希望你喜欢我的作品！
 
-<p align="center">
-    <img src="Kirisame_Night.png" alt="2" width="80%">
-</p>
+目前已有开源：雾雨邸（房子本体）
